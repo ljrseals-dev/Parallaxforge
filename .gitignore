@@ -1,0 +1,4 @@
+build/
+*.ppm
+*.pfscene
+.DS_Store

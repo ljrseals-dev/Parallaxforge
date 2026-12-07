@@ -1,0 +1,34 @@
+Local validation record
+TESTS PASS / 2D+3D RENDERS PASS
+
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/ParallaxForge/build
+[ 11%] [32mBuilding CXX object CMakeFiles/parallaxforge.dir/src/math.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/parallaxforge.dir/src/renderer.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/parallaxforge.dir/src/scene.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/parallaxforge.dir/src/chatbot.cpp.o[0m
+[ 55%] [32m[1mLinking CXX static library libparallaxforge.a[0m
+[ 55%] Built target parallaxforge
+[ 77%] [32mBuilding CXX object CMakeFiles/pf-tests.dir/tests/test_main.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/pf-chat.dir/src/main.cpp.o[0m
+[ 88%] [32m[1mLinking CXX executable pf-tests[0m
+[100%] [32m[1mLinking CXX executable pf-chat[0m
+[100%] Built target pf-tests
+[100%] Built target pf-chat
+Internal ctest changing into directory: /mnt/data/ParallaxForge/build
+Test project /mnt/data/ParallaxForge/build
+    Start 1: parallaxforge_tests
+1/1 Test #1: parallaxforge_tests ..............   Passed    0.02 sec
+
+[0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 1
+
+Total Test time (real) =   0.03 sec
+Rendered /mnt/data/ParallaxForge/sample-2d.ppm (960x540)
+Rendered perspective 3D scene /mnt/data/ParallaxForge/sample-3d.ppm\n
